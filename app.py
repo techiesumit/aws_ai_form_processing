@@ -7,6 +7,14 @@ from aws_form_idp.aws_form_idp_stack import AwsFormIdpStack
 
 
 app = cdk.App()
+
+# Determine environment if CDK_DEFAULT_ACCOUNT and CDK_DEFAULT_REGION are set
+kwargs = {}
+account = os.getenv('CDK_DEFAULT_ACCOUNT')
+region = os.getenv('CDK_DEFAULT_REGION')
+if account and region:
+    kwargs['env'] = cdk.Environment(account=account, region=region)
+
 AwsFormIdpStack(app, "AwsFormIdpStack",
     # If you don't specify 'env', this stack will be environment-agnostic.
     # Account/Region-dependent features and context lookups will not work,
@@ -23,6 +31,7 @@ AwsFormIdpStack(app, "AwsFormIdpStack",
     #env=cdk.Environment(account='123456789012', region='us-east-1'),
 
     # For more information, see https://docs.aws.amazon.com/cdk/latest/guide/environments.html
+    **kwargs
     )
 
 app.synth()
