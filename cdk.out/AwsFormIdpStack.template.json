@@ -451,10 +451,463 @@
     "aws:cdk:path": "AwsFormIdpStack/BucketNotificationsHandler050a0587b7544547bf325f094a3db834/Resource"
    }
   },
+  "MembersTableF1AE6D26": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "member_number",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "member_number",
+      "KeyType": "HASH"
+     }
+    ],
+    "TableName": "Members"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/MembersTable/Resource"
+   }
+  },
+  "GroupsTableE5F9C3F0": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "group_code",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "group_code",
+      "KeyType": "HASH"
+     }
+    ],
+    "TableName": "Groups"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/GroupsTable/Resource"
+   }
+  },
+  "PlansTableD3E3A972": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "plan_code",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "plan_code",
+      "KeyType": "HASH"
+     }
+    ],
+    "TableName": "Plans"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/PlansTable/Resource"
+   }
+  },
+  "BenefitsTable440A2C97": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "benefit_code",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "benefit_code",
+      "KeyType": "HASH"
+     }
+    ],
+    "TableName": "Benefits"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/BenefitsTable/Resource"
+   }
+  },
+  "PlanBenefitsTableA99A1FF1": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "plan_code",
+      "AttributeType": "S"
+     },
+     {
+      "AttributeName": "benefit_code",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "plan_code",
+      "KeyType": "HASH"
+     },
+     {
+      "AttributeName": "benefit_code",
+      "KeyType": "RANGE"
+     }
+    ],
+    "TableName": "PlanBenefits"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/PlanBenefitsTable/Resource"
+   }
+  },
+  "GroupPlansTable067EEA05": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "group_code",
+      "AttributeType": "S"
+     },
+     {
+      "AttributeName": "plan_code",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "group_code",
+      "KeyType": "HASH"
+     },
+     {
+      "AttributeName": "plan_code",
+      "KeyType": "RANGE"
+     }
+    ],
+    "TableName": "GroupPlans"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/GroupPlansTable/Resource"
+   }
+  },
+  "MemberPlansTable5BD2741C": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "member_number",
+      "AttributeType": "S"
+     },
+     {
+      "AttributeName": "plan_code",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "member_number",
+      "KeyType": "HASH"
+     },
+     {
+      "AttributeName": "plan_code",
+      "KeyType": "RANGE"
+     }
+    ],
+    "TableName": "MemberPlans"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/MemberPlansTable/Resource"
+   }
+  },
+  "ClaimsTableD23EAB22": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "claim_number",
+      "AttributeType": "S"
+     },
+     {
+      "AttributeName": "member_number",
+      "AttributeType": "S"
+     },
+     {
+      "AttributeName": "date_of_service",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "GlobalSecondaryIndexes": [
+     {
+      "IndexName": "ClaimsByMember",
+      "KeySchema": [
+       {
+        "AttributeName": "member_number",
+        "KeyType": "HASH"
+       },
+       {
+        "AttributeName": "date_of_service",
+        "KeyType": "RANGE"
+       }
+      ],
+      "Projection": {
+       "ProjectionType": "ALL"
+      }
+     }
+    ],
+    "KeySchema": [
+     {
+      "AttributeName": "claim_number",
+      "KeyType": "HASH"
+     }
+    ],
+    "TableName": "Claims"
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/ClaimsTable/Resource"
+   }
+  },
+  "SeedDataFunctionServiceRoleE381C492": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Fn::Join": [
+       "",
+       [
+        "arn:",
+        {
+         "Ref": "AWS::Partition"
+        },
+        ":iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+       ]
+      ]
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/SeedDataFunction/ServiceRole/Resource"
+   }
+  },
+  "SeedDataFunctionServiceRoleDefaultPolicy8832BC8E": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "dynamodb:BatchGetItem",
+        "dynamodb:BatchWriteItem",
+        "dynamodb:ConditionCheckItem",
+        "dynamodb:DeleteItem",
+        "dynamodb:DescribeTable",
+        "dynamodb:GetItem",
+        "dynamodb:GetRecords",
+        "dynamodb:GetShardIterator",
+        "dynamodb:PutItem",
+        "dynamodb:Query",
+        "dynamodb:Scan",
+        "dynamodb:UpdateItem"
+       ],
+       "Effect": "Allow",
+       "Resource": [
+        {
+         "Fn::GetAtt": [
+          "BenefitsTable440A2C97",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::GetAtt": [
+          "ClaimsTableD23EAB22",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::GetAtt": [
+          "GroupPlansTable067EEA05",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::GetAtt": [
+          "GroupsTableE5F9C3F0",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::GetAtt": [
+          "MemberPlansTable5BD2741C",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::GetAtt": [
+          "MembersTableF1AE6D26",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::GetAtt": [
+          "PlanBenefitsTableA99A1FF1",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::GetAtt": [
+          "PlansTableD3E3A972",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::Join": [
+          "",
+          [
+           {
+            "Fn::GetAtt": [
+             "ClaimsTableD23EAB22",
+             "Arn"
+            ]
+           },
+           "/index/*"
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "SeedDataFunctionServiceRoleDefaultPolicy8832BC8E",
+    "Roles": [
+     {
+      "Ref": "SeedDataFunctionServiceRoleE381C492"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/SeedDataFunction/ServiceRole/DefaultPolicy/Resource"
+   }
+  },
+  "SeedDataFunction0523C2C2": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": "cdk-hnb659fds-assets-371041973893-us-east-1",
+     "S3Key": "6966cdc6e15b55da652096b11a4800e9c5eedf0a9cebf919a66487992646d78d.zip"
+    },
+    "Environment": {
+     "Variables": {
+      "MEMBERS_TABLE": {
+       "Ref": "MembersTableF1AE6D26"
+      },
+      "GROUPS_TABLE": {
+       "Ref": "GroupsTableE5F9C3F0"
+      },
+      "PLANS_TABLE": {
+       "Ref": "PlansTableD3E3A972"
+      },
+      "BENEFITS_TABLE": {
+       "Ref": "BenefitsTable440A2C97"
+      },
+      "PLAN_BENEFITS_TABLE": {
+       "Ref": "PlanBenefitsTableA99A1FF1"
+      },
+      "GROUP_PLANS_TABLE": {
+       "Ref": "GroupPlansTable067EEA05"
+      },
+      "MEMBER_PLANS_TABLE": {
+       "Ref": "MemberPlansTable5BD2741C"
+      },
+      "CLAIMS_TABLE": {
+       "Ref": "ClaimsTableD23EAB22"
+      }
+     }
+    },
+    "Handler": "seed_dynamodb.handler",
+    "Role": {
+     "Fn::GetAtt": [
+      "SeedDataFunctionServiceRoleE381C492",
+      "Arn"
+     ]
+    },
+    "Runtime": "python3.12"
+   },
+   "DependsOn": [
+    "SeedDataFunctionServiceRoleDefaultPolicy8832BC8E",
+    "SeedDataFunctionServiceRoleE381C492"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/SeedDataFunction/Resource",
+    "aws:asset:path": "asset.6966cdc6e15b55da652096b11a4800e9c5eedf0a9cebf919a66487992646d78d",
+    "aws:asset:is-bundled": false,
+    "aws:asset:property": "Code"
+   }
+  },
+  "SeedDataFunctionLogGroup448FFF2E": {
+   "Type": "AWS::Logs::LogGroup",
+   "Properties": {
+    "LogGroupName": {
+     "Fn::Join": [
+      "",
+      [
+       "/aws/lambda/",
+       {
+        "Ref": "SeedDataFunction0523C2C2"
+       }
+      ]
+     ]
+    },
+    "RetentionInDays": 731
+   },
+   "UpdateReplacePolicy": "Retain",
+   "DeletionPolicy": "Retain",
+   "Metadata": {
+    "aws:cdk:path": "AwsFormIdpStack/SeedDataFunction/LogGroup/Resource"
+   }
+  },
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/62SwWobMRCGnyU6Blkl3lN9s920FEq72LktJsjSxFas1RiN5GDEvntZadc1SWlL6GmE5p9/vpFmKqbVVNzdyBeaKH2YWLMVaR2kOnD5Qo+JKpEWUR0gNInJGPATWAjwY/sMKhCbBR+Bs21WfJctsBm7ZZx5aPEkbY3WqDObMQ0UPJ5Zt+HLJ1cMeQlF06TBJBtcy0p+EC8kQbPpuJXtVkuRlk+uBt8aIoOOf45OBYOuSQzcyXh0LbgwICnUI91eOm3Bj6zRBTOQdzwxqfX9dXWTVbdsU6jGJh03shVphRaaXPSAtTdOmeOvuZvUbbJlCFLtvzprHFxy2fKvyT/7EsUW9OLMZokdR9VcKYyXuYumx5xn7jLnP3i/jzm/Ud+NDx/bQ4wFD9hn3vi8vdZ6HWSA/gPoCul31//LP4MX5o5T9SiJIJCY94Fb3JFI33D3xWM8NonZ4XjZ+VI/KrqOLyMFbFdAGL2C3Do/zXDxKl97PBkNvl9wnnuug9wZt+PXDmUNeX0Oe3QfKnFXiY83z2TMZFhisSrxJ1SZF4jXAwAA"
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/+1XXW/aMBT9LfVjZTwVnsYbMFZV+8oIe5gihBz7FlwcG9kOXWTlv092EkqHhCqtaB/iAdm65/rcI92bY9Mn/UGf3FzRR9tjfNOTIic+dZRtMH20S28HxI9LtgGXeURLp9+BBAdf8gdgzqKhMyVglMeMz7QANETXCCMDhd5RmWgpWIWGiIN1RleoXuDJvWoIcbM0OZlvSSLBYVqDt8ljaiFb1FjSIueU+Mm9SsAUwlqhFX5fKuaEVplHoHbCaFWAcq0kpnmnbk0Vl2A6raVyolVeY48o59PD01nMukaLAJ6L938BY+O6PtRY0IL4mZaQxUNznRihmNg+jUbm64bSOcrWd0oKBXtsX+8keJrX2rIAPq7Q0KNtlzViTJf7FjY5QeYo6m5a9gLuc2k+F+8F/bvR+PWEOcStK4bx7Fo+1wE5moTjMOepow7Cp2mflT0Ovxr/uYVewr8ZjqPVTFWN7WBJrQVnySgsWOqVJf6jXt0aXW4zj2S73V/pgfY4GEm7YzXmlaKF5jnxc5pHz99S40Sw1A8QDVg9PRFctQ3bFNUY5UJKoVafmqs0GX1fJtPZcjb9+m2azk88JzByodAzlZeSf7ak1cZdRP2zol6zJOX8VuqcyhSYVpya6k5x+BEcCYmwO3CSxkuib9Q1npTW6WIGVpeGQbwx4tXYBn7BE6N3goMJ/w5wdLTU0ZVQK3zIgF/4W9Q4qdxaqzcDcjMgb68erBC99jVPZs36E11d/Vw4DQAA"
    },
    "Metadata": {
     "aws:cdk:path": "AwsFormIdpStack/CDKMetadata/Default"

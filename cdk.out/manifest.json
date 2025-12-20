@@ -18,7 +18,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::371041973893:role/cdk-hnb659fds-deploy-role-371041973893-us-east-1",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::371041973893:role/cdk-hnb659fds-cfn-exec-role-371041973893-us-east-1",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-371041973893-us-east-1/fff4c8449102e418daeea407da2ac6f3b46e7def0067d6b46534b1d53a2c7a2f.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-371041973893-us-east-1/34b4b44ba817424486c6381be5c62231da02501fc187dff241e118cf12287098.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -131,18 +131,18 @@
             "type": "aws:cdk:warning",
             "data": "Failed to add construct metadata for node [ServiceRole]. Reason: ValidationError: The result of fromAwsManagedPolicyName can not be used in this API [ack: @aws-cdk/core:addConstructMetadataFailed]",
             "trace": [
-              "Annotations.addMessage (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2066)",
-              "Annotations.addWarningV2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:984)",
-              "addConstructMetadata (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\core\\lib\\metadata-resource.js:1:1490)",
-              "new Role2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\aws-iam\\lib\\role.js:1:12084)",
-              "new Role2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:681)",
-              "new Function2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\aws-lambda\\lib\\function.js:1:14132)",
-              "new Function2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:681)",
-              "Kernel._Kernel_create (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:549:25)",
-              "Kernel.create (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:219:93)",
-              "KernelHost.processRequest (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:15482:36)",
-              "KernelHost.run (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:15442:22)",
-              "Immediate._onImmediate (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:15443:45)",
+              "Annotations.addMessage (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2066)",
+              "Annotations.addWarningV2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:984)",
+              "addConstructMetadata (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\metadata-resource.js:1:1490)",
+              "new Role2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-iam\\lib\\role.js:1:12084)",
+              "new Role2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:681)",
+              "new Function2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-lambda\\lib\\function.js:1:14132)",
+              "new Function2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:681)",
+              "Kernel._Kernel_create (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:549:25)",
+              "Kernel.create (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:219:93)",
+              "KernelHost.processRequest (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:15482:36)",
+              "KernelHost.run (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:15442:22)",
+              "Immediate._onImmediate (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:15443:45)",
               "process.processImmediate (node:internal/timers:485:21)"
             ]
           },
@@ -269,23 +269,23 @@
             "type": "aws:cdk:warning",
             "data": "Failed to add method metadata for node [Role], method name addManagedPolicy. Reason: ValidationError: The result of fromAwsManagedPolicyName can not be used in this API [ack: @aws-cdk/core:addMethodMetadataFailed]",
             "trace": [
-              "Annotations.addMessage (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2066)",
-              "Annotations.addWarningV2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:984)",
-              "addMethodMetadata (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\core\\lib\\metadata-resource.js:1:1787)",
-              "WrappedClass.<anonymous> (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\core\\lib\\metadata-resource.js:1:2132)",
-              "new NotificationsResourceHandler (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\notifications-resource\\notifications-resource-handler.js:1:1233)",
-              "NotificationsResourceHandler.singleton (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\notifications-resource\\notifications-resource-handler.js:1:981)",
-              "BucketNotifications.createResourceOnce (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\notifications-resource\\notifications-resource.js:1:2631)",
-              "BucketNotifications.addNotification (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\notifications-resource\\notifications-resource.js:1:1236)",
-              "C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\bucket.js:1:11181",
-              "WrappedClass.withNotifications (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\bucket.js:1:11488)",
-              "WrappedClass.addEventNotification (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-oajEpD\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\bucket.js:1:11134)",
-              "C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:295:171",
-              "Kernel._Kernel_ensureSync (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:917:24)",
-              "Kernel.invoke (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:295:102)",
-              "KernelHost.processRequest (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:15482:36)",
-              "KernelHost.run (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:15442:22)",
-              "Immediate._onImmediate (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpmx1pqn5d\\lib\\program.js:15443:45)",
+              "Annotations.addMessage (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2066)",
+              "Annotations.addWarningV2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:984)",
+              "addMethodMetadata (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\metadata-resource.js:1:1787)",
+              "WrappedClass.<anonymous> (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\metadata-resource.js:1:2132)",
+              "new NotificationsResourceHandler (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\notifications-resource\\notifications-resource-handler.js:1:1233)",
+              "NotificationsResourceHandler.singleton (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\notifications-resource\\notifications-resource-handler.js:1:981)",
+              "BucketNotifications.createResourceOnce (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\notifications-resource\\notifications-resource.js:1:2631)",
+              "BucketNotifications.addNotification (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\notifications-resource\\notifications-resource.js:1:1236)",
+              "C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\bucket.js:1:11181",
+              "WrappedClass.withNotifications (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\bucket.js:1:11488)",
+              "WrappedClass.addEventNotification (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-s3\\lib\\bucket.js:1:11134)",
+              "C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:295:171",
+              "Kernel._Kernel_ensureSync (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:917:24)",
+              "Kernel.invoke (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:295:102)",
+              "KernelHost.processRequest (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:15482:36)",
+              "KernelHost.run (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:15442:22)",
+              "Immediate._onImmediate (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:15443:45)",
               "process.processImmediate (node:internal/timers:485:21)"
             ]
           },
@@ -366,6 +366,720 @@
           {
             "type": "aws:cdk:logicalId",
             "data": "BucketNotificationsHandler050a0587b7544547bf325f094a3db8347ECC3691"
+          }
+        ],
+        "/AwsFormIdpStack/MembersTable": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "partitionKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "billingMode": "PAY_PER_REQUEST",
+              "removalPolicy": "destroy",
+              "tableName": "*"
+            }
+          },
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "MembersTableF1AE6D26"
+            }
+          }
+        ],
+        "/AwsFormIdpStack/MembersTable/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MembersTableF1AE6D26"
+          }
+        ],
+        "/AwsFormIdpStack/MembersTable/ScalingRole": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          }
+        ],
+        "/AwsFormIdpStack/GroupsTable": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "partitionKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "billingMode": "PAY_PER_REQUEST",
+              "removalPolicy": "destroy",
+              "tableName": "*"
+            }
+          },
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "GroupsTableE5F9C3F0"
+            }
+          }
+        ],
+        "/AwsFormIdpStack/GroupsTable/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GroupsTableE5F9C3F0"
+          }
+        ],
+        "/AwsFormIdpStack/GroupsTable/ScalingRole": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          }
+        ],
+        "/AwsFormIdpStack/PlansTable": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "partitionKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "billingMode": "PAY_PER_REQUEST",
+              "removalPolicy": "destroy",
+              "tableName": "*"
+            }
+          },
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "PlansTableD3E3A972"
+            }
+          }
+        ],
+        "/AwsFormIdpStack/PlansTable/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "PlansTableD3E3A972"
+          }
+        ],
+        "/AwsFormIdpStack/PlansTable/ScalingRole": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          }
+        ],
+        "/AwsFormIdpStack/BenefitsTable": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "partitionKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "billingMode": "PAY_PER_REQUEST",
+              "removalPolicy": "destroy",
+              "tableName": "*"
+            }
+          },
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "BenefitsTable440A2C97"
+            }
+          }
+        ],
+        "/AwsFormIdpStack/BenefitsTable/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "BenefitsTable440A2C97"
+          }
+        ],
+        "/AwsFormIdpStack/BenefitsTable/ScalingRole": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          }
+        ],
+        "/AwsFormIdpStack/PlanBenefitsTable": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "partitionKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "sortKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "billingMode": "PAY_PER_REQUEST",
+              "removalPolicy": "destroy",
+              "tableName": "*"
+            }
+          },
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "PlanBenefitsTableA99A1FF1"
+            }
+          }
+        ],
+        "/AwsFormIdpStack/PlanBenefitsTable/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "PlanBenefitsTableA99A1FF1"
+          }
+        ],
+        "/AwsFormIdpStack/PlanBenefitsTable/ScalingRole": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          }
+        ],
+        "/AwsFormIdpStack/GroupPlansTable": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "partitionKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "sortKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "billingMode": "PAY_PER_REQUEST",
+              "removalPolicy": "destroy",
+              "tableName": "*"
+            }
+          },
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "GroupPlansTable067EEA05"
+            }
+          }
+        ],
+        "/AwsFormIdpStack/GroupPlansTable/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "GroupPlansTable067EEA05"
+          }
+        ],
+        "/AwsFormIdpStack/GroupPlansTable/ScalingRole": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          }
+        ],
+        "/AwsFormIdpStack/MemberPlansTable": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "partitionKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "sortKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "billingMode": "PAY_PER_REQUEST",
+              "removalPolicy": "destroy",
+              "tableName": "*"
+            }
+          },
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "MemberPlansTable5BD2741C"
+            }
+          }
+        ],
+        "/AwsFormIdpStack/MemberPlansTable/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "MemberPlansTable5BD2741C"
+          }
+        ],
+        "/AwsFormIdpStack/MemberPlansTable/ScalingRole": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          }
+        ],
+        "/AwsFormIdpStack/ClaimsTable": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "partitionKey": {
+                "name": "*",
+                "type": "S"
+              },
+              "billingMode": "PAY_PER_REQUEST",
+              "removalPolicy": "destroy",
+              "tableName": "*"
+            }
+          },
+          {
+            "type": "aws:cdk:hasPhysicalName",
+            "data": {
+              "Ref": "ClaimsTableD23EAB22"
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addGlobalSecondaryIndex": [
+                {
+                  "indexName": "*"
+                }
+              ]
+            }
+          }
+        ],
+        "/AwsFormIdpStack/ClaimsTable/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ClaimsTableD23EAB22"
+          }
+        ],
+        "/AwsFormIdpStack/ClaimsTable/ScalingRole": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          }
+        ],
+        "/AwsFormIdpStack/SeedDataFunction": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "environment": "*",
+              "code": "*",
+              "handler": "*",
+              "runtime": "*"
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addEnvironment": [
+                "*",
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addEnvironment": [
+                "*",
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addEnvironment": [
+                "*",
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addEnvironment": [
+                "*",
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addEnvironment": [
+                "*",
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addEnvironment": [
+                "*",
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addEnvironment": [
+                "*",
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addEnvironment": [
+                "*",
+                "*"
+              ]
+            }
+          }
+        ],
+        "/AwsFormIdpStack/SeedDataFunction/ServiceRole": [
+          {
+            "type": "aws:cdk:warning",
+            "data": "Failed to add construct metadata for node [ServiceRole]. Reason: ValidationError: The result of fromAwsManagedPolicyName can not be used in this API [ack: @aws-cdk/core:addConstructMetadataFailed]",
+            "trace": [
+              "Annotations.addMessage (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2066)",
+              "Annotations.addWarningV2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:984)",
+              "addConstructMetadata (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\metadata-resource.js:1:1490)",
+              "new Role2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-iam\\lib\\role.js:1:12084)",
+              "new Role2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:681)",
+              "new Function2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\aws-lambda\\lib\\function.js:1:14132)",
+              "new Function2 (C:\\Users\\Sumit\\AppData\\Local\\Temp\\jsii-kernel-ZKu8X2\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:681)",
+              "Kernel._Kernel_create (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:549:25)",
+              "Kernel.create (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:219:93)",
+              "KernelHost.processRequest (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:15482:36)",
+              "KernelHost.run (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:15442:22)",
+              "Immediate._onImmediate (C:\\Users\\Sumit\\AppData\\Local\\Temp\\tmpvcbhp7rd\\lib\\program.js:15443:45)",
+              "process.processImmediate (node:internal/timers:485:21)"
+            ]
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "attachInlinePolicy": [
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "attachInlinePolicy": [
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addToPrincipalPolicy": [
+                {}
+              ]
+            }
+          }
+        ],
+        "/AwsFormIdpStack/SeedDataFunction/ServiceRole/ImportServiceRole": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          }
+        ],
+        "/AwsFormIdpStack/SeedDataFunction/ServiceRole/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SeedDataFunctionServiceRoleE381C492"
+          }
+        ],
+        "/AwsFormIdpStack/SeedDataFunction/ServiceRole/DefaultPolicy": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": "*"
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "attachToRole": [
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "attachToRole": [
+                "*"
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          },
+          {
+            "type": "aws:cdk:analytics:method",
+            "data": {
+              "addStatements": [
+                {}
+              ]
+            }
+          }
+        ],
+        "/AwsFormIdpStack/SeedDataFunction/ServiceRole/DefaultPolicy/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SeedDataFunctionServiceRoleDefaultPolicy8832BC8E"
+          }
+        ],
+        "/AwsFormIdpStack/SeedDataFunction/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SeedDataFunction0523C2C2"
+          }
+        ],
+        "/AwsFormIdpStack/SeedDataFunction/LogGroup": [
+          {
+            "type": "aws:cdk:analytics:construct",
+            "data": {
+              "logGroupName": "*"
+            }
+          }
+        ],
+        "/AwsFormIdpStack/SeedDataFunction/LogGroup/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "SeedDataFunctionLogGroup448FFF2E"
           }
         ],
         "/AwsFormIdpStack/CDKMetadata/Default": [
